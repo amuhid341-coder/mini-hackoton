@@ -1,0 +1,28 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Top Bar */
+.top-bar {
+    background: #212934;
+    color: #cfd6e1;
+    font-size: 14px;
+    padding: 8px 0;
+}
+
+.top-bar i {
+    cursor: pointer;
+}
+
+/* Logo */
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+    color: #59ab6e !important;
+}
+
+
+.shoesimg img{
+width: 400px;
+height: 200px;
+}
